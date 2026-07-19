@@ -1,0 +1,18 @@
+[
+  {
+    "id": "task-001",
+    "status": "succeeded",
+    "summary": "Validated public fixture.",
+    "confidence": 0.91,
+    "sources": [
+      "fixture://demo/source-a"
+    ]
+  },
+  {
+    "id": "task-002",
+    "status": "done",
+    "summary": "Used an unsupported status.",
+    "confidence": 1.2,
+    "sources": []
+  }
+]

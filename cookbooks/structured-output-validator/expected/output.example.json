@@ -1,0 +1,21 @@
+{
+  "recipe": "structured-output-validator",
+  "records_checked": 2,
+  "valid_records": 1,
+  "validations": [
+    {
+      "errors": [],
+      "id": "task-001",
+      "valid": true
+    },
+    {
+      "errors": [
+        "status must be one of failed, partial, succeeded",
+        "confidence must be a number between 0 and 1",
+        "sources must be a non-empty list"
+      ],
+      "id": "task-002",
+      "valid": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "dispute_available": true,
+  "events": [
+    {
+      "actor": "demo-buyer-agent",
+      "state": "quote_requested",
+      "step": 1
+    },
+    {
+      "actor": "demo-provider-agent",
+      "amount": "0.025",
+      "currency": "USD",
+      "state": "quote_issued",
+      "step": 2
+    },
+    {
+      "actor": "demo-buyer-agent",
+      "state": "quote_accepted",
+      "step": 3
+    },
+    {
+      "actor": "demo-provider-agent",
+      "artifact": "fixture://outputs/summary.md",
+      "state": "work_delivered",
+      "step": 4
+    },
+    {
+      "actor": "demo-buyer-agent",
+      "quality_score": 0.94,
+      "state": "receipt_accepted",
+      "step": 5
+    }
+  ],
+  "external_effects": "none",
+  "final_state": "settled_simulated",
+  "happy_path": true,
+  "recipe": "agent-payment-simulator",
+  "safety_note": "Simulation only: no wallet, payment, signing, broadcast, or network operation occurred."
+}

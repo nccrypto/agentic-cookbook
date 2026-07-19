@@ -1,0 +1,5 @@
+{
+  "idea": "Build a cookbook that compares public protocol documentation snapshots and reports meaningful drift.",
+  "slug": "protocol-drift-digest",
+  "area": "protocol monitoring"
+}

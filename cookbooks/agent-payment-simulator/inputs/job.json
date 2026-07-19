@@ -1,0 +1,14 @@
+{
+  "buyer": "demo-buyer-agent",
+  "provider": "demo-provider-agent",
+  "task": "summarize-public-docs",
+  "quote": {
+    "amount": "0.025",
+    "currency": "USD",
+    "expires_after_steps": 2
+  },
+  "delivery": {
+    "artifact": "fixture://outputs/summary.md",
+    "quality_score": 0.94
+  }
+}

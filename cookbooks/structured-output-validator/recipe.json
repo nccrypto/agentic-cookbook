@@ -1,0 +1,10 @@
+{
+  "name": "Structured Output Validator",
+  "slug": "structured-output-validator",
+  "status": "experimental",
+  "one_command": "python3 scripts/run_recipe.py structured-output-validator",
+  "requires_network": false,
+  "requires_api_key": false,
+  "writes_external_state": false,
+  "expected_output": "cookbooks/structured-output-validator/expected/output.example.json"
+}

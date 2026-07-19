@@ -1,0 +1,11 @@
+[project]
+name = "agentic-cookbook"
+version = "0.1.0"
+description = "Executable experiments in agent workflows, protocols, evaluation, and agent-native commerce."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Kevin Morrison"}]
+
+[tool.agentic-cookbook]
+status = "experimental"

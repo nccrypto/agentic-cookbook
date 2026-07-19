@@ -1,0 +1,13 @@
+{
+  "name": "example/agent-protocol-demo",
+  "license": "MIT",
+  "default_branch": "main",
+  "latest_release_days_ago": 18,
+  "open_issues": 12,
+  "open_prs": 3,
+  "ci_status": "passing",
+  "has_readme": true,
+  "has_security_policy": true,
+  "has_contributing": false,
+  "stars": 247
+}

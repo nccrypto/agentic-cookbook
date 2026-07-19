@@ -1,0 +1,20 @@
+{
+  "mode": "plan-only",
+  "new_recipe": {
+    "area": "protocol monitoring",
+    "default_credentials": false,
+    "default_network": false,
+    "files_to_create": [
+      "cookbooks/protocol-drift-digest/README.md",
+      "cookbooks/protocol-drift-digest/recipe.json",
+      "cookbooks/protocol-drift-digest/inputs/example.json",
+      "cookbooks/protocol-drift-digest/expected/output.example.json",
+      "cookbooks/protocol-drift-digest/src/run.py"
+    ],
+    "idea": "Build a cookbook that compares public protocol documentation snapshots and reports meaningful drift.",
+    "one_command": "python3 scripts/run_recipe.py protocol-drift-digest",
+    "slug": "protocol-drift-digest"
+  },
+  "next_step": "Review the plan, then intentionally create the files in a separate change.",
+  "recipe": "recipe-scaffolder"
+}

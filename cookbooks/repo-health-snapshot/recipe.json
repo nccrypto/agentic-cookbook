@@ -1,0 +1,10 @@
+{
+  "name": "Repository Health Snapshot",
+  "slug": "repo-health-snapshot",
+  "status": "experimental",
+  "one_command": "python3 scripts/run_recipe.py repo-health-snapshot",
+  "requires_network": false,
+  "requires_api_key": false,
+  "writes_external_state": false,
+  "expected_output": "cookbooks/repo-health-snapshot/expected/output.example.json"
+}

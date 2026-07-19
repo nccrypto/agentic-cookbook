@@ -1,0 +1,18 @@
+{
+  "recipe": "repo-health-snapshot",
+  "recommended_next_step": "Add a CONTRIBUTING.md guide before scaling community intake.",
+  "repository": "example/agent-protocol-demo",
+  "signals": [
+    "ci-passing",
+    "recent-release",
+    "basic-docs-present",
+    "missing-contributing-guide",
+    "moderate-issue-load"
+  ],
+  "summary": {
+    "ci_status": "passing",
+    "license": "MIT",
+    "open_work_items": 15,
+    "stars": 247
+  }
+}
