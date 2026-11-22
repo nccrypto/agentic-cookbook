@@ -14,5 +14,25 @@
     "summary": "Used an unsupported status.",
     "confidence": 1.2,
     "sources": []
+  },
+  {
+    "id": "task-003",
+    "status": [
+      "partial"
+    ],
+    "summary": "Returned multiple status values.",
+    "confidence": 0,
+    "sources": [
+      "fixture://demo/source-b"
+    ]
+  },
+  {
+    "id": "task-004",
+    "status": "partial",
+    "summary": "Returned a boolean confidence score.",
+    "confidence": true,
+    "sources": [
+      "fixture://demo/source-c"
+    ]
   }
 ]

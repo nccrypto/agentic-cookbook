@@ -12,10 +12,11 @@ def validate(record: dict) -> list[str]:
     for key in ["id", "status", "summary", "confidence", "sources"]:
         if key not in record:
             errors.append(f"missing required field: {key}")
-    if record.get("status") not in ALLOWED_STATUS:
+    status = record.get("status")
+    if not isinstance(status, str) or status not in ALLOWED_STATUS:
         errors.append("status must be one of failed, partial, succeeded")
     confidence = record.get("confidence")
-    if not isinstance(confidence, (int, float)) or not 0 <= confidence <= 1:
+    if type(confidence) not in (int, float) or not 0 <= confidence <= 1:
         errors.append("confidence must be a number between 0 and 1")
     sources = record.get("sources")
     if not isinstance(sources, list) or not sources:
