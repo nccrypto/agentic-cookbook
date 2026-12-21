@@ -1,6 +1,6 @@
 {
   "recipe": "structured-output-validator",
-  "records_checked": 2,
+  "records_checked": 4,
   "valid_records": 1,
   "validations": [
     {
@@ -15,6 +15,20 @@
         "sources must be a non-empty list"
       ],
       "id": "task-002",
+      "valid": false
+    },
+    {
+      "errors": [
+        "status must be one of failed, partial, succeeded"
+      ],
+      "id": "task-003",
+      "valid": false
+    },
+    {
+      "errors": [
+        "confidence must be a number between 0 and 1"
+      ],
+      "id": "task-004",
       "valid": false
     }
   ]
