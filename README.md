@@ -26,6 +26,7 @@ python3 scripts/run_recipe.py structured-output-validator
 python3 scripts/run_recipe.py repo-health-snapshot
 python3 scripts/run_recipe.py agent-payment-simulator
 python3 scripts/run_recipe.py recipe-scaffolder
+python3 scripts/run_recipe.py evidence-first-action
 python3 scripts/check_expected_outputs.py
 python3 scripts/check_public_safety.py
 ```
@@ -52,6 +53,7 @@ credential assignments. The scan is a backstop, not a substitute for human revie
 | `repo-health-snapshot` | Developer automation | No | No | Open-source project health summarization from fixtures |
 | `agent-payment-simulator` | Agentic commerce | No | No | Buyer/provider quote, delivery, receipt, and dispute states |
 | `recipe-scaffolder` | Meta-tooling | No | No | Turning an idea into a reproducible cookbook plan |
+| `evidence-first-action` | Workflow judgment | No | No | Exact, fresh action readback versus acknowledgment alone |
 
 ## Safety boundary
 

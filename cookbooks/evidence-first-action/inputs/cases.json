@@ -1,0 +1,248 @@
+{
+  "as_of": "2030-01-01T10:20:00Z",
+  "cases": [
+    {
+      "case": "clean",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    },
+    {
+      "case": "accepted_only",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": null
+    },
+    {
+      "case": "wrong_job",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-18",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    },
+    {
+      "case": "wrong_revision",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "2",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    },
+    {
+      "case": "wrong_schedule",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T10:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    },
+    {
+      "case": "retained_draft",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "draft",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    },
+    {
+      "case": "predates_request",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T09:59:00Z"
+      }
+    },
+    {
+      "case": "stale",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:04:59Z"
+      }
+    },
+    {
+      "case": "future",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:01Z"
+      }
+    },
+    {
+      "case": "exact_boundary",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:05:00Z"
+      }
+    },
+    {
+      "case": "malformed_time",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "yesterday"
+      }
+    },
+    {
+      "case": "echoed_impossible_date",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-02-30T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-02-30T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    },
+    {
+      "case": "blank_job",
+      "request": {
+        "job_id": " ",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": " ",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    },
+    {
+      "case": "due_at_cutoff",
+      "request": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-01T10:20:00Z",
+        "requested_at": "2030-01-01T10:00:00Z"
+      },
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-01T10:20:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    },
+    {
+      "case": "missing_request",
+      "acknowledgment": "accepted",
+      "readback": {
+        "job_id": "print-demo-17",
+        "revision": "3",
+        "scheduled_for": "2030-01-02T09:00:00Z",
+        "state": "scheduled",
+        "observed_at": "2030-01-01T10:20:00Z"
+      }
+    }
+  ]
+}
