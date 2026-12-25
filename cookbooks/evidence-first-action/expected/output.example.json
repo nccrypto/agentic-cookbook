@@ -1,0 +1,81 @@
+{
+  "recipe": "evidence-first-action",
+  "scope": "synthetic scheduling evidence only",
+  "cases": [
+    {
+      "case": "clean",
+      "decision": "verified_scheduled",
+      "reason": "exact_fresh_readback"
+    },
+    {
+      "case": "accepted_only",
+      "decision": "hold",
+      "reason": "missing_readback"
+    },
+    {
+      "case": "wrong_job",
+      "decision": "hold",
+      "reason": "request_mismatch:job_id"
+    },
+    {
+      "case": "wrong_revision",
+      "decision": "hold",
+      "reason": "request_mismatch:revision"
+    },
+    {
+      "case": "wrong_schedule",
+      "decision": "hold",
+      "reason": "request_mismatch:scheduled_for"
+    },
+    {
+      "case": "retained_draft",
+      "decision": "hold",
+      "reason": "state_not_scheduled"
+    },
+    {
+      "case": "predates_request",
+      "decision": "hold",
+      "reason": "readback_predates_request"
+    },
+    {
+      "case": "stale",
+      "decision": "hold",
+      "reason": "stale_readback"
+    },
+    {
+      "case": "future",
+      "decision": "hold",
+      "reason": "future_readback"
+    },
+    {
+      "case": "exact_boundary",
+      "decision": "verified_scheduled",
+      "reason": "exact_fresh_readback"
+    },
+    {
+      "case": "malformed_time",
+      "decision": "hold",
+      "reason": "invalid_timestamp"
+    },
+    {
+      "case": "echoed_impossible_date",
+      "decision": "hold",
+      "reason": "invalid_timestamp"
+    },
+    {
+      "case": "blank_job",
+      "decision": "hold",
+      "reason": "invalid_field:job_id"
+    },
+    {
+      "case": "due_at_cutoff",
+      "decision": "hold",
+      "reason": "schedule_due"
+    },
+    {
+      "case": "missing_request",
+      "decision": "hold",
+      "reason": "missing_request"
+    }
+  ]
+}
